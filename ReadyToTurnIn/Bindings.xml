@@ -1,0 +1,3 @@
+<Bindings>
+	<Binding name="READYTOTURNIN_OPEN" header="READYTOTURNIN" category="ADDONS">ReadyToTurnIn_Open()</Binding>
+</Bindings>

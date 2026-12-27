@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Ready To Turn In
+## Notes: Adds a tab to the world map quest log that lists only the quests you can turn in, grouped by where you turn them in.
+## Author: adminmh-git
+## Version: 1.1.0
+## IconTexture: Interface\Icons\INV_Misc_Book_08
+## OptionalDeps: ForeverCore, ShortestPathForever, SkillUpForever, Questie, QuestieDB, EllesmereUI, EllesmereUIBlizzardSkin, EllesmereUIQuestTracker
+
+Data.lua
+Skin.lua
+Panel.lua
